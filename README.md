@@ -281,7 +281,7 @@ Potential improvements, subject to client approval:
 
 ## 13. GitHub Repository
 
-Repository URL: []
+Repository URL: [https://github.com/doroteyarog/SecureVault.git]
 
 ## 14. AI Usage Declaration
 
