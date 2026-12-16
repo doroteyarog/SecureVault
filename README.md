@@ -94,6 +94,8 @@ SecureVault/
 
 ## 6. Installation Instructions
 
+To run SecureVault, download or clone the repository from GitHub and open the project folder in Visual Studio Code. Ensure Python 3 is installed before following the installation instructions.
+
 ### Step 1: Open the project folder
 
 Open the SecureVault folder in Visual Studio Code.
