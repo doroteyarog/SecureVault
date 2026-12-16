@@ -295,3 +295,16 @@ Developed for CPU5005-20 Software Engineering,
 Assessment 2: Virtual Project, Bath Spa University.
 
 This application is intended for educational purposes.
+
+## 16. Project Schedule and Gantt Chart 
+
+The project schedule was developed using ProjectLibre as part of the software engineering project management process.
+
+The Gantt chart illustrates the project timeline, sprint planning, task durations, dependencies and allocation of responsibilities across the development team.
+
+The following files are available in the repository:
+
+- **Gantt Chart (.mpp):** [Download the editable ProjectLibre file](Gantt_Chart.mpp)
+- **Gantt Chart (PDF):** [View the project schedule in PDF format](Gantt_Chart.pdf)
+
+The MPP file contains the original project schedule and can be opened using ProjectLibre. The PDF version provides a convenient way to view the Gantt chart without installing project management software.
