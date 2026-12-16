@@ -281,13 +281,11 @@ Potential improvements, subject to client approval:
 
 ## 13. GitHub Repository
 
-Repository URL: [Insert actual GitHub repository link]
+Repository URL: []
 
 ## 14. AI Usage Declaration
 
-[Insert an accurate declaration of AI assistance used
-during development and error checking, following
-lecturer guidance.]
+[No content generated using AI technologies has been included in this work.]
 
 ## 15. Academic Purpose
 
