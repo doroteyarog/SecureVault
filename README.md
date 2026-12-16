@@ -16,7 +16,7 @@
 - Krystian Paszkowski
 - Ion Papanaga
 - Shakiratu Opeyemi Akinleye
-- Florin
+- Florin Datcu
 
 ## 1. Project Overview
 
